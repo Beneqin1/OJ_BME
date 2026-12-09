@@ -4,7 +4,7 @@ using namespace std;
 
 int main() {
     string s;
-    getline(cin, s); // 读取一整行，包含空格等字符
+    getline(cin, s);
 
     for (char &c : s) {
         if (c >= 'a' && c <= 'z') {
@@ -14,7 +14,6 @@ int main() {
         } else if (c >= '0' && c <= '9') {
             c = '0' + (c - '0' + 1) % 10;
         }
-        // 其他字符不变
     }
 
     cout << s << endl;
